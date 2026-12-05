@@ -57,6 +57,10 @@ Je conçois des architectures fiables et des produits qui tiennent en production
 
 > « Le code, c'est comme l'humour : quand il faut l'expliquer, c'est mauvais signe. » — **Cory House**
 
+<div align="center">
+  <img src="assets/divider-animated.svg" alt="" width="100%" />
+</div>
+
 ### `02` ⚙️ — STACK
 
 <p align="center">
@@ -75,6 +79,10 @@ Je conçois des architectures fiables et des produits qui tiennent en production
   <img src="https://img.shields.io/badge/OpenCV-6E3BD6?style=for-the-badge" alt="OpenCV" />
 </p>
 
+<div align="center">
+  <img src="assets/divider-animated.svg" alt="" width="100%" />
+</div>
+
 ### `03` 🚀 — PROJETS
 
 | Projet | Ce qu'il résout | Stack |
@@ -89,6 +97,10 @@ Je conçois des architectures fiables et des produits qui tiennent en production
 <p align="center">
   <a href="https://github.com/T0b0i7?tab=repositories"><img src="https://img.shields.io/badge/EXPLORER_MES_D%C3%89P%C3%94TS-0D0620?style=for-the-badge&logo=github&logoColor=B98AFF" alt="Explorer les dépôts" /></a>
 </p>
+
+<div align="center">
+  <img src="assets/divider-animated.svg" alt="" width="100%" />
+</div>
 
 ### `04` 🧠 — IA MODE
 
@@ -106,6 +118,10 @@ tobi@otaku:~$ echo "le prompt est un cahier des charges, pas une baguette magiqu
 Concrètement, l'IA me sert à **prototyper en heures plutôt qu'en semaines**, à **explorer des pistes** que je n'aurais pas eu le temps de tester, et à **débusquer les cas limites** que l'humain oublie. Mais l'architecture, la sécurité et la dernière ligne relue restent humaines. C'est ça, être *AI-augmented* : gagner en vitesse sans perdre le volant.
 
 Deux projets s'appuient d'ailleurs sur la vision par ordinateur : [AI Finger Counter](https://github.com/T0b0i7/ai-finger-counter) et [ISA Beauty](https://github.com/T0b0i7/isalipls-beauty-experience).
+
+<div align="center">
+  <img src="assets/divider-animated.svg" alt="" width="100%" />
+</div>
 
 ### `05` 🎌 — OTAKU CORNER
 
@@ -149,6 +165,10 @@ SOMMEIL  [##----------------------]   09%
   <img src="assets/quote-animated.svg" alt="Pagode néon animée au clair de lune : Build today, for a greater tomorrow." width="100%" />
 </div>
 
+<div align="center">
+  <img src="assets/divider-animated.svg" alt="" width="100%" />
+</div>
+
 ### `06` 📊 — STATS
 
 <div align="center">
@@ -175,6 +195,10 @@ SOMMEIL  [##----------------------]   09%
 </div>
 
 </details>
+
+<div align="center">
+  <img src="assets/divider-animated.svg" alt="" width="100%" />
+</div>
 
 ### `07` 📡 — CONTACT
 
