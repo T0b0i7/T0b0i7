@@ -6,7 +6,7 @@
 -->
 
 <div align="center">
-  <img src="assets/hero.webp" alt="Bannière néon : Eucher ABATTI — Software Engineer & Digital Solutions Architect, otaku geek augmenté par l'IA" width="100%" />
+  <img src="assets/hero-animated.svg" alt="Bannière néon animée : Eucher ABATTI — Software Engineer & Digital Solutions Architect, otaku geek augmenté par l'IA" width="100%" />
 </div>
 
 <h3 align="center">AI-Augmented &amp; Agentic Software Engineer</h3>
@@ -30,7 +30,7 @@
 </p>
 
 <div align="center">
-  <img src="assets/divider.png" alt="" width="100%" />
+  <img src="assets/divider-animated.svg" alt="" width="100%" />
 </div>
 
 ### `01` ⛩️ — IDENTITÉ
@@ -110,7 +110,7 @@ Deux projets s'appuient d'ailleurs sur la vision par ordinateur : [AI Finger Cou
 ### `05` 🎌 — OTAKU CORNER
 
 <p align="center">
-  <img src="assets/portrait.webp" alt="Portrait néon d'un shinobi — 夢を追え" width="240" />
+  <img src="assets/portrait-animated.svg" alt="Portrait néon animé d'un shinobi — 夢を追え" width="240" />
   <br/>
   <sub><i>夢を追え — poursuis tes rêves.</i></sub>
 </p>
@@ -146,7 +146,7 @@ SOMMEIL  [##----------------------]   09%
 ```
 
 <div align="center">
-  <img src="assets/quote.webp" alt="Pagode néon au clair de lune : Build today, for a greater tomorrow." width="100%" />
+  <img src="assets/quote-animated.svg" alt="Pagode néon animée au clair de lune : Build today, for a greater tomorrow." width="100%" />
 </div>
 
 ### `06` 📊 — STATS
@@ -190,7 +190,7 @@ SOMMEIL  [##----------------------]   09%
 </p>
 
 <div align="center">
-  <img src="assets/divider.png" alt="" width="100%" />
+  <img src="assets/divider-animated.svg" alt="" width="100%" />
 </div>
 
 <div align="center">
@@ -205,14 +205,15 @@ SOMMEIL  [##----------------------]   09%
 <br/>
 
 <p align="center">
-  <img src="assets/moodboard.webp" alt="Moodboard : concept de dashboard GitHub néon violet" width="100%" />
+  <img src="assets/moodboard-animated.svg" alt="Moodboard animé : concept de dashboard GitHub néon violet" width="100%" />
 </p>
 
-Ce profil est un **Markdown natif** habillé d'art généré par IA : texte sélectionnable, responsive, lisible par les lecteurs d'écran — le contraire d'une grande image unique. Les visuels sont optimisés en WebP et générés par le script [`tools/make_assets.py`](tools/make_assets.py).
+Ce profil est un **Markdown natif** habillé de visuels **SVG animés** : GitHub supprime JavaScript et CSS du Markdown, mais les animations CSS embarquées dans un SVG fonctionnent — et le mode `prefers-reduced-motion` est respecté. Le texte reste sélectionnable, responsive et lisible par les lecteurs d'écran.
 
+- **Mouvement** — halo lunaire, pétales de sakura, reflet sur le nom, étoile filante, scan du moodboard, particules en orbite. Zéro JavaScript, zéro GIF lourd.
 - **Palette** — nuit `#0D0620` · violet néon `#8C3DFF` · lavande `#B98AFF` · rose `#FF6AD5`
-- **Typo** — Segoe UI (titres) · Consolas (terminal) · Georgia italique (citations)
-- **Crédits** — artworks générés par IA, recadrés et compressés localement.
+- **Typo** — Segoe UI / Helvetica (titres) · Consolas / JetBrains Mono (terminal) · Georgia italique (citations)
+- **Poids** — artworks embarqués en WebP dans les SVG, générés par [`tools/make_animated.py`](tools/make_animated.py).
 - **Version précédente** — la [carte illustrée 100 % SVG](assets/github-profile.svg), conservée en archive.
 
 </details>

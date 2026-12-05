@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="40" viewBox="0 0 1600 40" role="presentation">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8C3DFF" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#8C3DFF" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#C79BFF" stop-opacity=".95"/>
+      <stop offset=".8" stop-color="#8C3DFF" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#8C3DFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cometGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F5ECFF" stop-opacity="0"/>
+      <stop offset=".7" stop-color="#F5ECFF" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#F5ECFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-300%" width="160%" height="700%"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <style>
+    .comet { animation: run 6.5s linear infinite; }
+    @keyframes run { from { transform: translateX(-220px) } to { transform: translateX(1620px) } }
+    .core { animation: pulse 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 0%,100% { opacity: .55; transform: scale(.85) } 50% { opacity: 1; transform: scale(1.25) } }
+    
+    @media (prefers-reduced-motion: reduce) {
+      .petal, .star, .moon, .shine, .dot, .comet, .glowpulse,
+      .breathe, .orbit, .kb, .sweep { animation: none !important; }
+    }
+
+  </style>
+  <rect x="0" y="19" width="1600" height="2" fill="url(#line)"/>
+  <rect x="0" y="17" width="1600" height="6" fill="url(#line)" filter="url(#blur)" opacity=".6"/>
+  <g class="comet"><rect x="0" y="18" width="150" height="4" fill="url(#cometGrad)" rx="2"/></g>
+  <g class="core" transform="translate(800,20)">
+    <circle r="22" fill="#8C3DFF" opacity=".2"/>
+    <circle r="13" fill="#B98AFF" opacity=".28"/>
+    <polygon points="0,-8 8,0 0,8 -8,0" fill="#F5ECFF"/>
+  </g>
+</svg>
