@@ -164,11 +164,17 @@ SOMMEIL  [##----------------------]   09%
   <img width="65%" src="https://streak-stats.demolab.com?user=T0b0i7&hide_border=false&border=4A24B8&stroke=B98AFF&ring=A45BFF&fire=FF6AD5&currStreakNum=FFFFFF&currStreakLabel=B98AFF&sideNums=E6DCFF&sideLabels=8B7BB8&dates=6E5A93&background=0D0620" alt="Série de contributions" />
 </div>
 
+<details>
+<summary>🐍 <b>Bonus</b> — le serpent des contributions <sub>(palette sombre)</sub></summary>
+<br/>
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/T0b0i7/T0b0i7/output/github-contribution-grid-snake-dark.svg" alt="Serpent qui mange les contributions GitHub" width="100%" />
   <br/>
-  <sub>🐍 Le serpent mange mes contributions — régénéré chaque nuit par GitHub Actions.</sub>
+  <sub>Le serpent mange mes contributions — régénéré chaque nuit par GitHub Actions.</sub>
 </div>
+
+</details>
 
 ### `07` 📡 — CONTACT
 
