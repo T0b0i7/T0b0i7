@@ -1,0 +1,23 @@
+# Sources locales non publiées (artworks originaux, notes, maquette HTML)
+*.png
+!assets/*.png
+read.md
+Tobi Dev GitHub.html
+
+# Fichiers de travail du script de génération
+tools/_*
+tools/preview*
+tools/chk-*
+tools/prev-*
+tools/mob-*
+tools/m500-*
+tools/*.png
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
